@@ -3,7 +3,7 @@
 By: Jackie Brandt 
 
 
-The Apache Software Foundation enables users across the world to collaborate and communicate on software development projects. Hadoop is the name of an open source project by the Apache Foundation. It is a piece of software that allows you to view data from a database, in the form of objects. On a more technical note, this open-source software framework is for distributed storage and processing of huge sets of data on clusters of commodity hardware. Because of this, Hadoop is one of the hottest technologies right now for data. 
+The Apache Software Foundation enables users across the world to collaborate and communicate on software development projects. Hadoop is the name of an open source project by the Apache Foundation, started in 2005 by Doug Cutting and Mike Cafarella. It is a piece of software that allows you to view data from a database, in the form of objects. On a more technical note, this open-source software framework is for distributed storage and processing of huge sets of data on clusters of commodity hardware. Because of this, Hadoop is one of the hottest technologies right now for data. 
 
 Files are essentially split into large blocks and distributed across nodes in a cluster in Hadoop.
 There are four modules the Apache Hadoop Framework consists of, which are as follows: Hadoop Common, Hadoop Distributed File System (HDFS), Hadoop YARN, and Hadoop MapReduce. The HDFS is the core of Apache Hadoop, as it is the storage part. MapReduce is the processing part. 
